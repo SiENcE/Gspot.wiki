@@ -1,5 +1,7 @@
 Welcome to the Gspot wiki!
 
+This wiki is under construction, and may be out-of-date or incomplete. For support, try [https://love2d.org/forums/viewtopic.php?f=5&t=8351&sid=0fc78ade7b0dfe9dc79857a59f7f91f7 the original thread over at love2d.org]
+
 [[Implementation| Implementation and Usage]]
 
 [[Elements]]
