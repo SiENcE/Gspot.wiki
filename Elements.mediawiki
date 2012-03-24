@@ -21,4 +21,4 @@ Element constructors add the relevant element to Gspot's elements table, and ret
 ----
 Back to : [[Implementation]]
 
-Continue to : [[Events]]
+Continue to : [[Attributes]]
