@@ -37,6 +37,12 @@ The following common values may be get and set.
 <pre>element.tip = 'string'</pre>
 :Displays string in a box when the mouse is over the element.
 
+
+=== Behaviours ===
+The following behaviours may be set for any element.
+
+Note : exceptions to be added
+
 <pre>element.update = function(this, dt)</pre>
 :Calls <code>element:update(dt)</code> every update, or as specified by <code>element.updateinterval</code>
 ::<code>dt</code> is passed along by the call to <code>Gspot:update(dt)</code>
