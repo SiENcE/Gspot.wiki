@@ -40,9 +40,9 @@ The following common values may be get and set.
 === Behaviours ===
 The following behaviours may be set for any element.
 
-ToDo :
-#functions enter, leave, wheelup, wheeldown
-#exceptions
+;ToDo :
+:functions enter, leave, wheelup, wheeldown
+:exceptions
 
 <pre>element.update = function(this, dt)</pre>
 :Calls <code>element:update(dt)</code> every update, or as specified by <code>element.updateinterval</code>
