@@ -1,0 +1,24 @@
+The following gui elements are defined in Gspot.
+
+[[group]] (label, position, parent)
+
+[[button]] (label, position, parent)
+:[[option]] (label, position, value, parent)
+:[[imgbutton]] (label, position, image, parent)
+
+[[input]] (label, position, parent)
+
+[[checkbox]] (label, position, value, parent) - not yet implemented
+
+[[image]] (label, position, image, parent)
+
+[[scrollgroup]] (label, position, parent)
+:[[scroll]] (label, position, values, parent)
+
+[[hidden]] (label, position, parent)
+
+Element constructors add the relevant element to Gspot's elements table, and return a reference to the new element.
+----
+Back to : [[Implementation]]
+
+Continue to : [[Events]]
