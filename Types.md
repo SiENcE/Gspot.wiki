@@ -1,5 +1,6 @@
 The following object types are used within Gspot.
 
+=== element ===
 <pre>element = {
   type = string,
   label = string,
@@ -12,6 +13,7 @@ The following object types are used within Gspot.
 }</pre>
 element inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
 
+=== position ===
 <pre>element.pos = {
   x = number,
   y = number,
@@ -20,6 +22,7 @@ element inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</cod
 }
 element.pos = element:newpos({number, number, number, number})</pre>
 
+=== values ===
 <pre>element.values = {
   min = number,
   max = number,
