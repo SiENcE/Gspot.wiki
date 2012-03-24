@@ -1,4 +1,3 @@
-__FORCETOC__
 Unless otherwise stated, <code>this</code> refers to this element.
 
 === Reserved values ===
@@ -40,6 +39,8 @@ The following common values may be get and set.
 
 === Behaviours ===
 The following behaviours may be set for any element.
+
+ToDo : functions enter, leave, wheelup, wheeldown
 
 Note : exceptions to be added
 
