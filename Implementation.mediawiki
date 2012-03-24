@@ -1,0 +1,11 @@
+Copy Gspot.lua into your project directory, and include the module in the usual way :
+<pre>
+gui = require('Gspot')
+</pre>
+
+Gspot.lua returns an instance with a constructor. To create instances of the Gspot object, use :
+
+<pre>
+mainmenu = gui()
+</pre>
+
