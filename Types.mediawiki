@@ -22,11 +22,21 @@ element inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</cod
 }
 element.pos = element:newpos({number, number, number, number})</pre>
 
-=== values ===
-<pre>element.values = {
+=== color ===
+<pre>element.color = {
+  fg = color,
+  bg = color,
+  default = color,
+  hilite = color,
+  focus = color,
+}</pre>
+<code>element.color</code> inherits from <code>Gspot.color</code>
+
+=== scollvalues ===
+<pre>scroller.values = {
   min = number,
   max = number,
   current = number,
   step = number
 }
-element.vaues = element:scrollvalues({number, number, number, number})</pre>
+scroller.values = element:scrollvalues({number, number, number, number})</pre>
