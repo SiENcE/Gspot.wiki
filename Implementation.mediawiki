@@ -8,9 +8,7 @@ gui = require('Gspot')
 
 love.load = function()
   local button = gui:button('Hello', {128, 128, 128, 16})
-  button.click = function(this)
-    print('Hello!')
-  end
+  button.click = function(this) print('Hello!') end
 end
 love.update = function(dt)
   gui:update(dt)
