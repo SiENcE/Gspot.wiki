@@ -7,3 +7,5 @@ Welcome to the Gspot wiki!
 [[Attributes]]
 
 [[Functions]]
+
+[[Types]]
