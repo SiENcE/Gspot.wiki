@@ -1,6 +1,6 @@
 Welcome to the Gspot wiki!
 
-[[Usage|Installation and Usage]]
+[[Implementation]]
 
 [[Elements]]
 
