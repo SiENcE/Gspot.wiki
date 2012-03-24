@@ -6,6 +6,4 @@ Welcome to the Gspot wiki!
 
 [[Attributes]]
 
-[[Events]]
-
 [[Functions]]
