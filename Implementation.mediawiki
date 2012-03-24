@@ -1,11 +1,31 @@
-Copy Gspot.lua into your project directory, and include the module in the usual way :
+Copy Gspot.lua into your project directory, and include the module in the usual way : <code>gui = require('Gspot')</code>
+
+Gspot.lua returns an instance with a constructor. To create more instances use <code>mainmenu = gui()</code>
+
+The following is a basic main.lua for use with LÖVE :
 <pre>
 gui = require('Gspot')
+
+love.load = function()
+  local button = gui:button('Hello', {128, 128, 128, 16})
+  button.click = function(this)
+    print('Hello!')
+  end
+end
+love.update = function(dt)
+  gui:update(dt)
+end
+love.draw = function()
+  gui:draw()
+end
+
+love.keypressed = function(key, code)
+  gui:keypress(key, code) -- if you don't want text input, you don't need this
+end
+love.mousepressed = function(x, y, button)
+  gui:mousepress(x, y, button)
+end
+love.mousereleased = function(x, y, button)
+  gui:mouserelease(x, y, button)
+end
 </pre>
-
-Gspot.lua returns an instance with a constructor. To create instances of the Gspot object, use :
-
-<pre>
-mainmenu = gui()
-</pre>
-
