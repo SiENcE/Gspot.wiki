@@ -1,4 +1,4 @@
-A button, which, when clicked, sets parent.value to element.value.
+A button, which, when clicked, sets <code>parent.value</code> to <code>element.value</code> and indicates its selected state by changing its colour.
 
 Examples :
 
