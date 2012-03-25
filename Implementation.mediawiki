@@ -37,5 +37,6 @@ The following exceptions adhere to convention, but accept different types as the
 <pre>Gspot:element(string label, table or Gspot.pos pos, string path or love.image img, Gspot.element parent)</pre>
 :scrollbar elements, which are constructed as follows.
 <pre>Gspot:element(string label, table or Gspot.pos pos, table or Gspot.scrollvalues values, Gspot.element parent)</pre>
-
+----
 See [[Elements]] for a complete list of predefined element constructors.
+----
