@@ -1,2 +1,4 @@
 A box with a label, aligned top left.
+
+<code>local button = Gspot:button(label, pos, parent)</code>
 ----
