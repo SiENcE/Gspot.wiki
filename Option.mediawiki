@@ -2,7 +2,8 @@ A shortcut for a button, which, when clicked, sets <code>parent.value</code> to 
 
 <code>local option = Gspot:option(label, pos, value, parent)</code>
 
-Additional values : number or string or table or function <code>value</code>
+Additional values :
+:number or string or table or function <code>value</code>
 
 Reserved behaviours : <code>click</code>
 ----
