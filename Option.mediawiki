@@ -1,12 +1,4 @@
 A shortcut for a button, which, when clicked, sets <code>parent.value</code> to <code>element.value</code> and indicates its selected state by changing its colour.
 
 Reserved indices : <code>value, click</code>
-
-Examples :
-
-<pre>Gspot:option()</pre>
-Renders a button of default size with no label and no value.
-
-<pre>Gspot:option('Option 1', {x = 128, y = 128}, '1', parentgroup)</pre>
-As above, but labelled "Option 1", using some default values, and positioned relative to element <code>parentgroup</code>. <code>parentgroup.value</code> will be set to <code>1</code> if the option is selected.
 ----
