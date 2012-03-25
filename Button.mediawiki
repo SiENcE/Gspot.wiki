@@ -5,5 +5,5 @@ Examples :
 <pre>Gspot:button()</pre>
 Renders a button of default size with no label
 
-<pre>Gspot:button('Button', {x = 128, y = Gspot.style.unit * 3, w = 64, h = Gspot.style.unit}, parentgroup)</pre>
+<pre>local button = Gspot:button('Button', {x = 128, y = Gspot.style.unit * 3, w = 64, h = Gspot.style.unit}, parentgroup)</pre>
 As above, but labelled "Button", with explicit values, and positioned relative to element parentgroup</pre>
