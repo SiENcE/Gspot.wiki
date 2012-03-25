@@ -4,15 +4,14 @@ The following object types are used within Gspot.
 === element ===
 <pre>element = {
   type = string,
-  label = string,
-  pos = position,
+  label = string or nil,
+  pos = Gspot.pos,
   parent = element or nil,
   children = table,
   display = true,
-  orig = position,
-  color = table,
+  style = style,
 }</pre>
-<code>element.style</code> inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
+<code>element</code> inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
 
 === position ===
 <pre>element.pos = {
@@ -32,7 +31,7 @@ element.pos = element.pos ^ Gspot:pos({number, number})
 
 element:getpos() -- returns the element's absolute position</pre>
 
-=== element.style, Gspot.style ===
+=== style ===
 <pre>element.color = {
   unit = number,
   font = love.font,
