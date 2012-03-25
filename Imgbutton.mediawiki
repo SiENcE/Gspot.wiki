@@ -1,4 +1,4 @@
-A shortcut for a button which displays an image.
+A shortcut for a button which displays an image and a label.
 
 <code>local imgbutton = Gspot:imgbutton(label, pos, img, parent)</code>
 
