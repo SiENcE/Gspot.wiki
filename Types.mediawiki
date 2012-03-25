@@ -12,7 +12,7 @@ The following object types are used within Gspot.
   orig = position,
   color = table,
 }</pre>
-element inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
+<code>element.style</code> inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
 
 === position ===
 <pre>element.pos = {
@@ -21,17 +21,28 @@ element inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</cod
   w = number,
   h = number,
 }
-element.pos = element:newpos({number, number, number, number})</pre>
+element.pos = Gspot:pos({number, number, number, number})
 
-=== color ===
+element.pos = -element.pos
+element.pos = element.pos + Gspot:pos({number, number})
+element.pos = element.pos - Gspot:pos({number, number})
+element.pos = element.pos * Gspot:pos({number, number})
+element.pos = element.pos / Gspot:pos({number, number})
+element.pos = element.pos ^ Gspot:pos({number, number})
+
+element:getpos() -- returns the element's absolute position</pre>
+
+=== element.style, Gspot.style ===
 <pre>element.color = {
+  unit = number,
+  font = love.font,
   fg = color,
   bg = color,
   default = color,
   hilite = color,
   focus = color,
 }</pre>
-<code>element.color</code> inherits from <code>Gspot.color</code>
+<code>element.style</code> inherits from <code>element.parent.style</code> or <code>Gspot.style</code>
 
 === scollvalues ===
 <pre>scroller.values = {
@@ -40,4 +51,4 @@ element.pos = element:newpos({number, number, number, number})</pre>
   current = number,
   step = number
 }
-scroller.values = element:scrollvalues({number, number, number, number})</pre>
+scroller.values = Gspot:scrollvalues({number, number, number, number})</pre>
