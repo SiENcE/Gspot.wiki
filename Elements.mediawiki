@@ -8,7 +8,7 @@ The following gui elements are defined in Gspot.
 
 [[input]] (label, position, parent)
 
-[[checkbox]] (label, position, value, parent) - not yet implemented
+[[checkbox]] (label, position, value, parent)
 
 [[image]] (label, position, image, parent)
 
