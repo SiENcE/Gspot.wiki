@@ -1,6 +1,6 @@
 A text input box, which gains focus when clicked, and calls element:done() when it has focus and the enter key is pressed.
 
-<code>local input = Gspot.input(label, pos, parent)
+<code>local input = Gspot.input(label, pos, parent)</code>
 
 Additional values :
 :string <code>value</code> the text
