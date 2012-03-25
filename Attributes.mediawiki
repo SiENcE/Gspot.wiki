@@ -97,6 +97,7 @@ The following common values may be get and set.
 <pre>element.value</pre>
 :The value associated with an option element, or
 :The value of the selected option, if this element is the parent of an option element.
+:True or False, indicating the state of a checkbox element
 
 <pre>element.values</pre>
 :Values associated with a scrollbar element.
