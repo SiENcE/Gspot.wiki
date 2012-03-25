@@ -27,9 +27,9 @@ element.pos = element.pos + Gspot:pos({number, number})
 element.pos = element.pos - Gspot:pos({number, number})
 element.pos = element.pos * Gspot:pos({number, number})
 element.pos = element.pos / Gspot:pos({number, number})
-element.pos = element.pos ^ Gspot:pos({number, number})
+element.pos = element.pos ^ Gspot:pos({number, number})</pre>
 
-element:getpos() -- returns the element's absolute position</pre>
+<code>element:getpos()</code> returns the element's absolute position
 
 === style ===
 <pre>element.color = {
