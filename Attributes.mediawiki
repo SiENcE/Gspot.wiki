@@ -25,13 +25,15 @@ The following common values may be get but not set.
 === Common values ===
 The following common values may be get and set.
 
-<pre>element.color = table</pre>
-:A colortable which inherits from Gspot.color. This is initialized without values, and is used to set independent element colours.
-::<code>element.color.fg</code> is the foreground colour, used to render text.
-::<code>element.color.bg</code> is the background colour, used to render group backgrounds.
-::<code>element.color.default</code> is the default button colour.
-::<code>element.color.hilite</code> is the button hilight colour, used when the mouse is over the element.
-::<code>element.color.focus</code> is used to render selected options.
+<pre>element.style = table</pre>
+:A style table which inherits from element.parent.style or Gspot.style. This is initialized without values, and is used to set independent styles.
+::<code>style.unit</code> is a standard unit, used to maintain consistency. Default 16px.
+::<code>style.font</code> is used to render text.
+::<code>style.fg</code> is the foreground colour, used to render text.
+::<code>style.bg</code> is the background colour, used to render group backgrounds.
+::<code>style.default</code> is the default button colour.
+::<code>style.hilite</code> is the button hilight colour, used when the mouse is over the element.
+::<code>style.focus</code> is used to render selected options.
 
 <pre>element.tip = 'string'</pre>
 :Displays string in a box when the mouse is over the element.
