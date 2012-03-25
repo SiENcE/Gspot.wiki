@@ -1,6 +1,6 @@
 A shortcut for a button, which, when clicked, sets <code>parent.value</code> to <code>element.value</code> and indicates its selected state by changing its colour.
 
-<code>local option = Gspot:option(label, pos, value, parent)
+<code>local option = Gspot:option(label, pos, value, parent)</code>
 
 Reserved behaviours : <code>click</code>
 ----
