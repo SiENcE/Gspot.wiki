@@ -1,0 +1,6 @@
+An image with a label and no background box.
+
+<code>local image = Gspot:image(label, pos, img, parent)</code>
+
+Additional values :
+:string path or love.image <code>img</code>
