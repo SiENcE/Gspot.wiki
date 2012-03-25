@@ -108,3 +108,4 @@ The following common values may be get and set.
 <pre>element.img</pre>
 :The image associated with an image or imgbutton element.
 ::use <code>element.img = element:loadimage('path or image')</code> to change the image associated with one of these elements.
+----
