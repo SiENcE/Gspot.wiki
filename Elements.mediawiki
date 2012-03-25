@@ -19,6 +19,3 @@ The following gui elements are defined in Gspot.
 
 [[hidden]] (label, position, parent)
 ----
-Back to : [[Implementation]]
-
-Continue to : [[Attributes]]
