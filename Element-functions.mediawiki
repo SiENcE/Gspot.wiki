@@ -41,5 +41,38 @@ Returns <code>nil</code> if the image cannot be found.
 
 Called by <code>Gspot:element()</code>
 
+<pre>element:getparent()</pre>
+Returns the topmost element (lowest in draw order) of <code>element</code>'s heirarchy, or <code>element</code> if <code>element</code> has no parent.
 
+<pre>element:addchild(child)</pre>
+Adds <code>child</code> to <code>element.children</code> and sets <code>child.parent</code> to <code>element</code>.
 
+<pre>element:remchild(child)</pre>
+Removes <code>child</code> from <code>element.children</code> sets <code>child.parent</code> to <code>nil</code>, and adjusts <code>child.pos</code> to maintain its absolute positioning.
+
+<pre>element:stack()</pre>
+Brings <code>element</code> and its children to the top, placing them last in draw order.
+
+<pre>element:show()</pre>
+Sets <code>element.display</code> to <code>True</code>, so it will be drawn and respond to input.
+
+Repeats this process for all elements lower down in the element heirarchy.
+
+<pre>element:show()</pre>
+Sets <code>element.display</code> to <code>False</code>, so it will no longer be drawn or respond to input.
+
+Repeats this process for all elements lower down in the element heirarchy.
+
+<pre>element:focus()</pre>
+Gives <code>element</code> focus, allowing it to accept keyboard input.
+
+Use <code>Gspot:unfocus() to unset focus. See [[Gspot functions]]
+
+<pre>element:rect(mode)
+element.rect(pos, mode)</pre>
+A shortcut to <code>love.graphihcs.drawrect(mode, element.pos.x, element.pos.y, element.pos.w, element.pos.h)</code> or <code>love.graphihcs.drawrect(mode, pos.x, pos.y, pos.w, pos.h)</code>
+
+<pre>element:scrollvalues(values)</pre>
+Formats table <code>values</code> to be used as values for a scrollbar.
+
+----
