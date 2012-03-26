@@ -5,29 +5,30 @@ The following object types are used within Gspot.
 <pre>element = {
   type = string,
   label = string or nil,
-  pos = Gspot.pos,
+  pos = Gspot:pos(pos),
   parent = element or nil,
-  children = table,
-  display = true,
-  style = style,
+  Gspot = reference,
 }</pre>
-<code>element</code> inherits from <code>Gspot[element.type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
+<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
 
-=== position ===
+=== pos (position) ===
 <pre>element.pos = {
   x = number,
   y = number,
   w = number,
   h = number,
+  r = number,
 }
-element.pos = Gspot:pos({number, number, number, number})
 
-element.pos = -element.pos
-element.pos = element.pos + Gspot:pos({number, number})
-element.pos = element.pos - Gspot:pos({number, number})
-element.pos = element.pos * Gspot:pos({number, number})
-element.pos = element.pos / Gspot:pos({number, number})
-element.pos = element.pos ^ Gspot:pos({number, number})</pre>
+pos = -pos
+pos = pos + number or Gspot:pos({number, number})
+pos = pos - number or Gspot:pos({number, number})
+pos = pos * number or Gspot:pos({number, number})
+pos = pos / number or Gspot:pos({number, number})
+pos = pos ^ number or Gspot:pos({number, number})</pre>
+<code>Gspot:pos(nil or {} or {number, number, number, number})</code> returns a table which inherits from Gspot.pos_mt.
+
+<code>Gspot:pos()</code> also accepts a table with an incomplete set of named ordinals (x, y, w, h, r), or a table containing a pos index to be formatted, and returns a fully-formed pos type in either case, with missing values initialized to Gspot.style.unit.
 
 <code>element:getpos()</code> returns the element's absolute position
 
@@ -44,10 +45,10 @@ element.pos = element.pos ^ Gspot:pos({number, number})</pre>
 <code>element.style</code> inherits from <code>element.parent.style</code> or <code>Gspot.style</code>
 
 === scollvalues ===
-<pre>scroller.values = {
+<pre>scroll.values = {
   min = number,
   max = number,
   current = number,
   step = number
-}
-scroller.values = Gspot:scrollvalues({number, number, number, number})</pre>
+}</pre>
+<code>Gspot:scrollvalues({number, number, number, number})</code> returns a set of values formatted for use by a scrollbar.
