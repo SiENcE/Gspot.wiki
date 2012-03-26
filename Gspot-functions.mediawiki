@@ -16,6 +16,12 @@ Called from <code>love.mouserelease(x, y, button)</code>
 <pre>Gspot:keypress(key, code)</pre>
 Called from <code>love.keypressed(key, code)</code>
 
+<pre>Gspot:clone(tab)</pre>
+Returns a reference to a deep clone of <code>tab</code> with metatables copied from <code>tab</code>.
+
+<pre>Gspot.getindex(tab, val)</pre>
+Returns the index in <code>tab</code> at which <code>val</code> is found, or <code>False</code>.
+
 <pre>Gspot:pos()
 Gspot:pos(table)</pre>
 Position type constructor. See [[Gspot Types]]
