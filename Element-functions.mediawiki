@@ -9,6 +9,6 @@ Draws element <code>this</code>.
 Called by <code>Gspot:draw()</code>
 
 === Inherited Functions ===
-The following functions are inherited from Gspot.util.
+The following functions are inherited from <code>Gspot.util</code>
 
 Section incomplete
