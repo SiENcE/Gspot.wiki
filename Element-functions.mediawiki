@@ -1,4 +1,4 @@
-=== Inherent Functions ===
+=== Raw Functions ===
 <pre>element = Gspot.elementtype(this, Gspot, label, pos, parent)</pre>
 Element constructor.
 See [[Elements]]
