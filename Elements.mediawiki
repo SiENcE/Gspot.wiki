@@ -20,4 +20,7 @@ The following gui elements are defined in Gspot.
 :[[scroll]] (label, pos, values, parent)
 
 [[hidden]] (label, pos, parent)
+
+[[radius]] (label, pos, parent)
+
 ----
