@@ -16,3 +16,25 @@ Called from <code>love.mouserelease(x, y, button)</code>
 <pre>Gspot:keypress(key, code)</pre>
 Called from <code>love.keypressed(key, code)</code>
 
+<pre>Gspot:pos()
+Gspot:pos(table)</pre>
+Position type constructor. See [[Gspot Types]]
+
+<pre>Gspot:Element()</pre>
+Element type constructor. See [[Gspot Types]]
+
+Called by <code>Gspot[elementtype].load()</code>
+
+<pre>Gspot:add(element, setscroller)</pre>
+Fills out an element, and inserts it in <code>Gspot.elements</code>
+
+<pre>Gspot:rem(element)</pre>
+Removes <code>element</code> from <code>Gspot.elements</code>, and element heirarchy.
+
+<pre>Gspot:setfocus(element)</pre>
+Gives <code>element</code> focus, allowing it to accept keyboard input.
+
+Called from element:focus()
+
+<pre>Gspot:unfocus()</pre>
+Clears focus.
