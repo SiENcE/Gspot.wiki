@@ -8,9 +8,6 @@ The following behaviours may be set for any element.
 :Calls <code>element:update(dt)</code> every update, or as specified by <code>element.updateinterval</code>
 ::<code>dt</code> is passed along by the call to <code>Gspot:update(dt)</code>
 
-<pre>element.updateinterval = seconds</pre>
-:Sets an interval at which to call <code>element:update(dt)</code>
-
 <pre>element.click = function(this)</pre>
 :Called when the element is clicked with the left mouse button.
 
