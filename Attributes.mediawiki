@@ -1,27 +1,5 @@
 Unless otherwise stated, <code>this</code> refers to this element.
 
-=== Reserved values ===
-The following common values may be get but not set.
-
-<pre>element.Gspot</pre>
-:A reference to the instance which contains this element.
-
-<pre>element.parent</pre>
-:A reference to this element's parent element, or nil. This element will be positioned relative to parent's position.
-:use <code>element:addchild(this)</code> and <code>this.parent:remchild(this)</code> to allow relative positioning, where :
-::<code>element</code> is any element
-::<code>this</code> is the element to add or remove from parent's children.
-
-<pre>element.children</pre>
-:A table containing references to this element's children. See above for usage.
-
-<pre>element.display</pre>
-:true if the element is to be shown, false if hidden.
-:use <code>element:show()</code> and <code>element:hide()</code> to show and hide an element along with its children.
-
-<pre>element.dt</pre>
-:Time in seconds since element.uptade() was called, if <code>element.update</code> is set.
-
 === Common values ===
 The following common values may be get and set.
 
@@ -48,6 +26,28 @@ The following common values may be get and set.
 
 <pre>element.tip = 'string'</pre>
 :Displays string in a box when the mouse is over the element.
+
+=== Reserved values ===
+The following common values may be get but not set.
+
+<pre>element.Gspot</pre>
+:A reference to the instance which contains this element.
+
+<pre>element.parent</pre>
+:A reference to this element's parent element, or nil. This element will be positioned relative to parent's position.
+:use <code>element:addchild(this)</code> and <code>this.parent:remchild(this)</code> to allow relative positioning, where :
+::<code>element</code> is any element
+::<code>this</code> is the element to add or remove from parent's children.
+
+<pre>element.children</pre>
+:A table containing references to this element's children. See above for usage.
+
+<pre>element.display</pre>
+:true if the element is to be shown, false if hidden.
+:use <code>element:show()</code> and <code>element:hide()</code> to show and hide an element along with its children.
+
+<pre>element.dt</pre>
+:Time in seconds since element.uptade() was called, if <code>element.update</code> is set.
 
 === Behaviours ===
 The following behaviours may be set for any element.
