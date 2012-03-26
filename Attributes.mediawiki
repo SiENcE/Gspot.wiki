@@ -25,6 +25,9 @@ The following common values may be get but not set.
 === Common values ===
 The following common values may be get and set.
 
+<pre>element.label = string</pre>
+:A label to display for the element. Used for any text directly associated with an element.
+
 <pre>element.pos = Gspot:pos()</pre>
 :A positioning table, which inherits from Gspot.pos_mt
 ::<code>pos.x</code> is an element's horizontal position, originating in the top-left corner, and relative to <code>element.parent.pos.x</code> if set.
@@ -45,7 +48,6 @@ The following common values may be get and set.
 
 <pre>element.tip = 'string'</pre>
 :Displays string in a box when the mouse is over the element.
-
 
 === Behaviours ===
 The following behaviours may be set for any element.
