@@ -23,7 +23,7 @@ Position type constructor. See [[Gspot Types]]
 <pre>Gspot:Element()</pre>
 Element type constructor. See [[Gspot Types]]
 
-Called by <code>Gspot[elementtype].load()</code>
+Called by <code>Gspot[elementtype]()</code>
 
 <pre>Gspot:add(element, setscroller)</pre>
 Fills out an element, and inserts it in <code>Gspot.elements</code>
