@@ -6,3 +6,13 @@ Called from <code>love.update(dt)</code>
 
 <pre>Gspot:draw()</pre>
 Called from <code>love.draw()</code>
+
+<pre>Gspot:mousepress(x, y, button)</pre>
+Called from <code>love.mousepressed(x, y, button)</code>
+
+<pre>Gspot:mouserelease(x, y, button)</pre>
+Called from <code>love.mouserelease(x, y, button)</code>
+
+<pre>Gspot:keypress(key, code)</pre>
+Called from <code>love.keypressed(key, code)</code>
+
