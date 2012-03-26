@@ -23,7 +23,8 @@ Returns a reference to a deep clone of <code>tab</code> with metatables copied f
 Returns the index in <code>tab</code> at which <code>val</code> is found, or <code>False</code>.
 
 <pre>Gspot:pos()
-Gspot:pos(table)</pre>
+Gspot:pos(table)
+Gspot:pos(element)</pre>
 Position type constructor. See [[Gspot Types]]
 
 <pre>Gspot:Element()</pre>
