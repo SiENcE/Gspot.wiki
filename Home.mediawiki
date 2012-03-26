@@ -8,5 +8,6 @@ This wiki is under construction, and may be out-of-date or incomplete. For suppo
 
 [[Elements]]
 :[[Element Functions]]
-:[[Attributes|Attributes and Behaviours]]
+:[[Element Attributes]]
+:[[Behaviours]]
 
