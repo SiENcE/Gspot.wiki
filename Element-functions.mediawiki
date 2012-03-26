@@ -1,9 +1,9 @@
 === Raw Functions ===
-<pre>element = Gspot.elementtype(this, Gspot, label, pos, parent)</pre>
-Element constructor.
-See [[Elements]]
+The following functions are defined within an element. Neither is called explicitly.
+<pre>element = Gspot[elementtype](this, Gspot, label, pos, parent)</pre>
+Element constructor. See [[Elements]]
 
-<pre>element.draw(this, pos)</pre>
+<pre>element:draw(pos)</pre>
 Draws element <code>this</code>.
 
 Called by <code>Gspot:draw()</code>
@@ -11,4 +11,3 @@ Called by <code>Gspot:draw()</code>
 === Inherited Functions ===
 The following functions are inherited from <code>Gspot.util</code>
 
-Section incomplete
