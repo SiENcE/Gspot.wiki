@@ -25,6 +25,14 @@ The following common values may be get but not set.
 === Common values ===
 The following common values may be get and set.
 
+<pre>element.pos = Gspot:pos()</pre>
+:A positioning table, which inherits from Gspot.pos_mt
+::<code>pos.x</code> is an element's horizontal position, originating in the top-left corner, and relative to <code>element.parent.pos.x</code> if set.
+::<code>pos.y</code> is an element's vertical position, originating in the top-left corner, and relative to <code>element.parent.pos.y</code> if set.
+::<code>pos.w</code> is an element's width.
+::<code>pos.h</code> is an element's height.
+::<code>pos.r</code> is an element's radius. Not fully implemented.
+
 <pre>element.style = table</pre>
 :A style table which inherits from element.parent.style or Gspot.style. This is initialized without values, and is used to set independent styles.
 ::<code>style.unit</code> is a standard unit, used to maintain consistency. Default 16px.
@@ -99,7 +107,7 @@ The following common values may be get and set.
 <pre>element.value</pre>
 :The value associated with an option element, or
 :The value of the selected option, if this element is the parent of an option element.
-:True or False, indicating the state of a checkbox element
+:bool indicating the state of a checkbox element
 
 <pre>element.values</pre>
 :Values associated with a scrollbar element.
