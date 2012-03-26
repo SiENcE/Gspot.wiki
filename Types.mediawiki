@@ -6,10 +6,13 @@ The following object types are used within Gspot.
   type = string,
   label = string or nil,
   pos = Gspot:pos(pos),
-  parent = element or nil,
+  parent = element reference or nil,
+  children = {},
   Gspot = reference,
 }</pre>
-<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> and <code>Gstop.util</code>. See [[Utility functions]].
+<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> and <code>Gstop.util</code>, and contains a reference to the Gspot instance which created it. This is then filled out by <code>Gspot:add(element)</code>, which formats label, adds style and display, and inserts the element into element.parent.children if necessary.
+
+See [[Utility functions]].
 
 === pos (position) ===
 <pre>element.pos = {
