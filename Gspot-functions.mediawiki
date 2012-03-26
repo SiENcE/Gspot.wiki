@@ -25,10 +25,10 @@ Returns the index in <code>tab</code> at which <code>val</code> is found, or <co
 <pre>Gspot:pos()
 Gspot:pos(table)
 Gspot:pos(element)</pre>
-Position type constructor. See [[Gspot Types]]
+Returns a new <code>pos</code> table based on supplied parameters. See [[Gspot Types]]
 
 <pre>Gspot:Element()</pre>
-Element type constructor. See [[Gspot Types]]
+Returns a basic <code>element</code> table based on supplied parameters. See [[Gspot Types]]
 
 Called by <code>Gspot[elementtype]()</code>
 
