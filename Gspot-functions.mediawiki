@@ -34,7 +34,7 @@ Removes <code>element</code> from <code>Gspot.elements</code>, and element heira
 <pre>Gspot:setfocus(element)</pre>
 Gives <code>element</code> focus, allowing it to accept keyboard input.
 
-Called from element:focus()
+Called from <code>element:focus()</code>
 
 <pre>Gspot:unfocus()</pre>
 Clears focus.
