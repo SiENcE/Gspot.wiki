@@ -38,3 +38,5 @@ Called from element:focus()
 
 <pre>Gspot:unfocus()</pre>
 Clears focus.
+
+----
