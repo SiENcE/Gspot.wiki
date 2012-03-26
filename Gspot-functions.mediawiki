@@ -1,0 +1,8 @@
+<pre>Gspot:load()</pre>
+Module constructor. Returns an instance of Gspot.
+
+<pre>Gspot:update(dt)</pre>
+Called from <code>love.update(dt)</code>
+
+<pre>Gspot:draw()</pre>
+Called from <code>love.draw()</code>
