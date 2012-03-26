@@ -10,7 +10,7 @@ The following object types are used within Gspot.
   children = {},
   Gspot = reference,
 }</pre>
-<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> and <code>Gstop.util</code>, and contains a reference to the Gspot instance which created it. This is then filled out by <code>Gspot:add(element)</code>, which formats label, adds style and display, and inserts the element into element.parent.children if necessary.
+<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> and <code>Gstop.util</code>, and contains a reference to the Gspot instance which created it. This is then filled out by <code>Gspot:add(element)</code>, which formats <code>element.label</code>, adds <code>element.style, element.display</code>, and inserts a reference to the element into <code>element.parent.children</code>, before inserting the element into <code>Gspot.elements</code>.
 
 See [[Utility functions]].
 
