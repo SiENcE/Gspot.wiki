@@ -17,20 +17,27 @@ Called from <code>love.mouserelease(x, y, button)</code>
 Called from <code>love.keypressed(key, code)</code>
 
 <pre>Gspot:clone(tab)</pre>
-Returns a reference to a deep clone of <code>tab</code> with metatables copied from <code>tab</code>.
+Returns a reference to a deep clone of <code>tab</code> with false values omitted, and metatables copied from <code>tab</code>.
 
 <pre>Gspot.getindex(tab, val)</pre>
 Returns the index in <code>tab</code> at which <code>val</code> is found, or <code>False</code>.
+
+<pre>Gspot:element()</pre>
+Returns a basic <code>element</code> table based on supplied parameters. See [[Gspot Types]]
+
+Called by <code>Gspot[elementtype]()</code>
 
 <pre>Gspot:pos()
 Gspot:pos(table)
 Gspot:pos(element)</pre>
 Returns a new <code>pos</code> table based on supplied parameters. See [[Gspot Types]]
 
-<pre>Gspot:Element()</pre>
-Returns a basic <code>element</code> table based on supplied parameters. See [[Gspot Types]]
+Called by <code>Gspot.element()</code>
 
-Called by <code>Gspot[elementtype]()</code>
+<pre>Gspot:scrollvalues()</pre>
+Returns a new <code>scrollvalues</code> table based on supplied parameters. See [[Gspot Types]]
+
+Called by <code>Gspot.scroll()</code>
 
 <pre>Gspot:add(element, setscroller)</pre>
 Fills out an element, and inserts it in <code>Gspot.elements</code>
