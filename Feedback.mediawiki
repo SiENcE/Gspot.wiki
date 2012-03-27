@@ -1,0 +1,6 @@
+Text (using <code>element.label</code> as text), which fades over <code>element.life</code> seconds and then removes itself.
+If no positioning data is supplied, will automatically stack itself below existing feedback elements, and shifts upward when older feedback elements are removed.
+
+<pre>local element = Gspot:feedback(label, pos, parent)
+local element = Gspot:feedback(label)</pre>
+----
