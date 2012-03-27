@@ -18,7 +18,7 @@ love.draw = function()
 end
 
 love.keypressed = function(key, code)
-  gui:keypress(key, code) -- if you don't want text input, you don't need this
+  gui:keypress(key, code)
 end
 love.mousepressed = function(x, y, button)
   gui:mousepress(x, y, button)
@@ -29,14 +29,15 @@ end
 </pre>
 
 The basic convention for constructing an element is :
-<pre>Gspot:element(string label, table or Gspot.pos pos, Gspot.element parent)</pre>
-Some element constructors stray from this convention if they have an additional value associated with them, and are constructed as follows.
-<pre>Gspot:element(string label, table or Gspot.pos pos, string value, Gspot.element parent)</pre>
-The following exceptions adhere to convention, but accept different types as their 3rd (5th) parameter.
+<pre>Gspot:element(string label, nil or table or Gspot.pos pos, nil or Gspot.element parent)</pre>
+Some element constructors accept an additional parameter, as follows.
+<pre>Gspot:element(string label, nil or table or Gspot.pos pos, nil or Gspot.element parent, variable value)</pre>
+The following exceptions adhere to convention, but accept different types as their 4rd (6th) parameter.
 :image and imgbutton elements, which are constructed as follows.
-<pre>Gspot:element(string label, table or Gspot.pos pos, string path or love.image img, Gspot.element parent)</pre>
+<pre>Gspot:element(string label, nil or table or Gspot.pos pos, nil or Gspot.element parent, string path or love.image img)</pre>
 :scrollbar elements, which are constructed as follows.
-<pre>Gspot:element(string label, table or Gspot.pos pos, table or Gspot.scrollvalues values, Gspot.element parent)</pre>
-----
+<pre>Gspot:element(string label, nil or table or Gspot.pos pos, nil or Gspot.element parent, nil or table or Gspot.scrollvalues values)</pre>
+
 See [[Elements]] for a complete list of predefined element constructors.
+
 ----
