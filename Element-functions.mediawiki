@@ -42,7 +42,7 @@ Called by <code>Gspot:element()</code>
 <pre>element:setfont(font, size)
 element:setfont(size)
 element:setfont()</pre>
-Loads font <code>font or element.style.font</code> using <code>love.graphics.newFont(font, size)</code> and sets element.style.font.
+Loads font <code>font or element.style.font</code> using <code>love.graphics.newFont(font, size)</code> or <code>love.graphics.newFont(size)</code> and sets element.style.font.
 
 If no parameters are set, clones <code>element.style<code> without a font index, allowing styling to fall back on <code>parent.style<code>
 
