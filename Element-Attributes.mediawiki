@@ -49,22 +49,4 @@ The following common values may be get but not set.
 <pre>element.dt</pre>
 :Time in seconds since element.uptade() was called, if <code>element.update</code> is set.
 
-=== Element-specific values ===
-The following common values may be get and set.
-
-<pre>element.value</pre>
-:The value associated with an option element, or
-:The value of the selected option, if this element is the parent of an option element.
-:bool indicating the state of a checkbox element
-
-<pre>element.values</pre>
-:Values associated with a scrollbar element.
-::<code>element.values.min</code> is the minimum value for this scrollbar.
-::<code>element.values.max</code> is the maximum value for this scrollbar. If this scrollbar is attached to a scrollgroup, this will be automatically updated when a child is added to the scrollgroup.
-::<code>element.values.current</code> is the current value for this scrollbar.
-::<code>element.values.step</code> is the amount by which to step the value of this scrollbar when scrolling with the mouse wheel.
-
-<pre>element.img</pre>
-:The image associated with an image or imgbutton element.
-::use <code>element.img = element:loadimage('path or image')</code> to change the image associated with one of these elements.
 ----
