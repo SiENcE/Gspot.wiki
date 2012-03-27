@@ -2,6 +2,9 @@ A shortcut for a button which displays an image and a label.
 
 <code>local imgbutton = Gspot:imgbutton(label, pos, parent, img)</code>
 
+Additional constructor arguments :
+:nil or string path or love.image <code>img</code> the image to display.
+
 Additional values :
-:nil or string path or love.image <code>img</code>
+:nil or love.image <code>img</code> the image to display.
 ----
