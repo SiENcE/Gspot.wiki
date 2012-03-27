@@ -5,7 +5,8 @@ The following object types are used within Gspot.
 <pre>element = {
   type = string,
   label = string or nil,
-  pos = Gspot:pos(pos),
+  pos = Gspot.pos,
+  style = Gspot.style,
   parent = element reference or nil,
   children = {},
   Gspot = reference,
