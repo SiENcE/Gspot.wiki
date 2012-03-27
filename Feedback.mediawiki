@@ -3,4 +3,13 @@ If no positioning data is supplied, will automatically stack itself below existi
 
 <pre>local element = Gspot:feedback(label, pos, parent)
 local element = Gspot:feedback(label)</pre>
+
+Additional values :
+:number (0-255) <code>alpha</code> used for fading
+:number (seconds) <code>life</life> indicated maximum lifespan of this element.
+:bool <code>autopos</code> indicates if the element's positioning is being handled automatically.
+
+:number <code>Gspot.feedback.lines</code> the number of lines currently in the feedback queue.
+
+Reserved behaviours : <code>update</code>
 ----
