@@ -3,10 +3,10 @@ A shortcut for a button, which, when clicked, sets <code>parent.value</code> to 
 <pre>local element = Gspot:option(label, pos, parent, value)</pre>
 
 Additional constructor arguments :
-:valiable <code>value</code> This option's value.
+:valiable <code>value</code> this option's value.
 
 Additional values :
-:valiable <code>value</code> This option's value.
+:valiable <code>value</code> this option's value.
 
 Reserved behaviours : <code>click</code>
 ----
