@@ -1,4 +1,4 @@
-A box with a label, aligned top left.
+A box with a label, aligned top left, which hilights when the mouse is over.
 
 <pre>local button = Gspot:button(label, pos, parent)</pre>
 ----
