@@ -1,0 +1,3 @@
+An element which is not drawn, but responds to input.
+<pre>local element = Gspot:hidden(label, pos, parent)</pre>
+Only positioning data is relevant.
