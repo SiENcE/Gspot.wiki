@@ -33,13 +33,20 @@ Returns <code>True</code>if point <code>pos.x, pos.y</code> or <code>element.pos
 
 Returns <code>False</code> otherwise.
 
-<pre>element:loadimage(img)
-element:loadimage()</pre>
+<pre>element:setimage(img)
+element:setimage()</pre>
 Loads image <code>img or element.img</code> using <code>love.graphics.newImage(img)</code> and returns the resulting image.
 
-Returns <code>nil</code> if the image cannot be found.
-
 Called by <code>Gspot:element()</code>
+
+<pre>element:setfont(font, size)
+element:setfont(size)
+element:setfont()</pre>
+Loads font <code>font or element.style.font</code> using <code>love.graphics.newFont(font, size)</code> and sets element.style.font.
+
+If no parameters are set, clones <code>element.style<code> without a font index, allowing styling to fall back on <code>parent.style<code>
+
+Called by <code>Gspot.text.load()</code>
 
 <pre>element:getparent()</pre>
 Returns the topmost element (lowest in draw order) of <code>element</code>'s heirarchy, or <code>element</code> if <code>element</code> has no parent.
