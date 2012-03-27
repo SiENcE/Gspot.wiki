@@ -29,7 +29,7 @@ Returns the distance between points <code>pos.x, pos.y</code> or <code>element.p
 <pre>element:withinradius(radius)
 element.withinradius(pos, radius)
 element.withinradius(element, radius)</pre>
-Returns <code>True</code>if point <code>pos.x, pos.y</code> or <code>element.pos.x, element.pos.y</code> lies within the bounds of </code>radius</code> or </code>radius.pos</code>.
+Returns <code>True</code>if point <code>pos.x, pos.y</code> or <code>element.pos.x, element.pos.y</code> lies within <code>radius.r</code> of point </code>radius.x, radius.y</code> or </code>radius.pos.x, radius.pos.y</code>.
 
 Returns <code>False</code> otherwise.
 
@@ -51,21 +51,23 @@ Called by <code>Gspot.text.load()</code>
 <pre>element:getparent()</pre>
 Returns the topmost element (lowest in draw order) of <code>element</code>'s heirarchy, or <code>element</code> if <code>element</code> has no parent.
 
-<pre>element:addchild(child)</pre>
-Adds <code>child</code> to <code>element.children</code> and sets <code>child.parent</code> to <code>element</code>.
+<pre>element:addchild(child, accrue)</pre>
+Adds <code>child</code> to <code>element.children</code>, sets <code>child.parent</code> to <code>element</code>, and re-assigns <code>child.style</code>'s inheritance.
+
+If <code>accrue</code> then sets <code>element.maxh</code> to the accrued height of <code>element</code>'s child elements, excluding <code>element.scroller</code>.
 
 <pre>element:remchild(child)</pre>
-Removes <code>child</code> from <code>element.children</code> sets <code>child.parent</code> to <code>nil</code>, and adjusts <code>child.pos</code> to maintain its absolute positioning.
+Removes <code>child</code> from <code>element.children</code> sets <code>child.parent</code> to <code>nil</code>, adjusts <code>child.pos</code> to maintain its absolute positioning, and re-assigns <code>child.style</code>'s inheritance to <code>Gspot.style</code> without changing values.
 
 <pre>element:stack()</pre>
-Brings <code>element</code> and its children to the top, placing them last in draw order.
+Brings <code>element</code> and its children to the top, placing them last in draw order, in their proper order.
 
 <pre>element:show()</pre>
 Sets <code>element.display</code> to <code>True</code>, so it will be drawn and respond to input.
 
 Repeats this process for all elements lower down in the element heirarchy.
 
-<pre>element:show()</pre>
+<pre>element:hide()</pre>
 Sets <code>element.display</code> to <code>False</code>, so it will no longer be drawn or respond to input.
 
 Repeats this process for all elements lower down in the element heirarchy.
