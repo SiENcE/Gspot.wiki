@@ -1,9 +1,12 @@
 A checkbox with a label, which toggles its state when clicked.
 
-<code>local button = Gspot:button(label, pos, parent, value)</code>
+<pre>local element = Gspot:button(label, pos, parent, value)</pre>
+
+Additional constructor arguments :
+:bool <code>value</code> initial state. Default : <code>False</code>
 
 Additional values :
-:bool <code>value</code> indicates checked state
+:bool <code>value</code> indicates state.
 
 Reserved behaviours : <code>click</code>
 ----
