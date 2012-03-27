@@ -1,6 +1,6 @@
 Uses a screenbuffer to draw scrollable content.
 
-<pre>local scrollgroup = Gspot:scrollgroup(label, pos, parent)</pre>
+<pre>local element = Gspot:scrollgroup(label, pos, parent)</pre>
 
 Additional values :
 :Gspot.scroll <code>scroller</code> This element's scrollbar, which it automatically generates when created.
