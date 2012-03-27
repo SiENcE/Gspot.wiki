@@ -1,2 +1,3 @@
 A box with a label, aligned middle center, which hilights when the mouse is over.
+<pre>local element = Gspot:button(label, pos, parent)</pre>
 ----
