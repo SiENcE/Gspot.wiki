@@ -1,6 +1,6 @@
-Text, aligned top left, and wrapped to <code>element.pos.w</code>.
+Text (using <code>element.label</code> as text), aligned top left, and wrapped to <code>element.pos.w</code>.
 
-<code>local text = Gspot:text(label, pos, parent)</code> - uses label as text to render.
+<pre>local text = Gspot:text(label, pos, parent)</pre>
 
 This element overrides <code>Gspot.util.setfont()</code>
 ----
