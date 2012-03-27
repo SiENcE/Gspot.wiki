@@ -6,8 +6,8 @@ Additional values :
 :string <code>value</code> the text
 :number <code>cursor</code> the position of the cursor
 :number <code>cursorlife</code> used to blink the cursor when the element has focus
-:number <code>keydelay</code>
-:number <code>keyrepeat</code>
+:nil or number <code>keydelay</code>
+:nil or number <code>keyrepeat</code>
 
 Reserved behaviours : <code>click, keypress, done</code>
 ----
