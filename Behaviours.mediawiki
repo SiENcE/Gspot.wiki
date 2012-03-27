@@ -1,18 +1,32 @@
 The following behaviours may be set for any element.
 
-;ToDo :
-:functions enter, leave, wheelup, wheeldown
-:exceptions
+See [[Elements]] for reserved behaviours.
+
+When overriding a reserved behaviour, use <code>this.Gspot[this.type].behaviour(this)</code> to retain default functionality, where <code>behaviour</code> is the behaviour being overridden.
 
 <pre>element.update = function(this, dt)</pre>
 :Calls <code>element:update(dt)</code> every update, or as specified by <code>element.updateinterval</code>
 ::<code>dt</code> is passed along by the call to <code>Gspot:update(dt)</code>
 
-<pre>element.click = function(this)</pre>
-:Called when the element is clicked with the left mouse button.
+<pre>element.enter = function(this)</pre>
+:Calls <code>element:enter()</code> when the mouse enters the bounds of <code>element</code>.
+
+<pre>element.leave = function(this)</pre>
+:Calls <code>element:leave()</code> when the mouse leaves the bounds of <code>element</code>.
+
+<pre>element.click = function(this, x, y, button)</pre>
+:Calls <code>element:click()</code> when the element is clicked with the left mouse button.
+
+<code>x, y, button</code> passed along by the call to <code>Gspot:mousepress(x, y, button)</code>
 
 <pre>element.rclick = function(this)</pre>
 :As above, but applies to the right mouse button.
+
+<pre>element.wheelup = function(this, x, y, button)</pre>
+:Calls <code>element:wheelup(x, y, button)</code> when the mousewheel is scrolled up while over this element.
+
+<pre>element.wheeldown = function(this, x, y, button)</pre>
+:Calls <code>element:wheeldown(x, y, button)</code> when the mousewheel is scrolled down while over this element.
 
 <pre>element.drag = true</pre>
 :Allows this element to be dragged with the mouse, and calls element:drop(bucket) when released.
@@ -22,28 +36,28 @@ The following behaviours may be set for any element.
 :As above, but applies to the right mouse button.
 
 <pre>element.drag = function(this)</pre>
-:As above, and will be called every update until released.
-::<code>this</code> is this element.
+:As <code>element.drag = true</code>, and <code>element:drag()</code> will be called every update until released.
 
 <pre>element.rdrag = function(this)</pre>
 :As above, but applies to the right mouse button.
 
 <pre>element.drop = function(this, bucket)</pre>
-:If set, will be called when this element is dropped.
-::<code>this</code> is this element.
+:Calls <code>element:drop(bucket)</code> when this element is dropped.
 ::<code>bucket</code> is the topmost element under this element, or false.
 
 <pre>element.rdrop = function(this, bucket)</pre>
 :As above, but applies to the right mouse button.
 
 <pre>element.catch = function(this, ball)</pre>
-:If set, will be called when an element is dropped onto this element.
-::<code>this</code> is this element.
+:Calls <code>element:catch(ball)</code> when an element is dropped onto this element.
 ::<code>ball</code> is the element being dropped.
 
 <pre>element.rcatch = function(this, ball)</pre>
 :As above, but applies to the right mouse button.
 
 <pre>element.keypress = function(this, key, code)</pre>
-:If set, will be called when a key is pressed while this element has focus. Use <code>Gspot:setfocus(this)</code><code>Gspot:unfocus()</code> to set and clear focus, and <code>Gspot.focus</code> to get the element which has focus, or false.
+:Calls <code>element:keypress(key, code)</code> when a key is pressed while this element has focus.
+
+Use <code>Gspot:setfocus(this)</code><code>Gspot:unfocus()</code> to set and clear focus, and <code>Gspot.focus</code> to get the element which has focus, or false.
 ::<code>key, code</code> passed along by the call to <code>Gspot:keypress(key, code)</code>
+----
