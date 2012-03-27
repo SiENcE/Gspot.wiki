@@ -1,6 +1,11 @@
 A vertical scrollbar.
 
+<pre>local element = Gspot:scroll(label, pos, parent, values)</pre>
+
+Additional constructor arguments :
+:nil or table or :Gspot.scrollvalues <code>values</code> initial values associated with this element. See [[Gspot Types]]
+
 Additional values :
-:Gspot.scrollvalues <code>values</code> The values associated with this element. See [[Gspot Types]]
+:Gspot.scrollvalues <code>values</code> values associated with this element. See [[Gspot Types]]
 
 Reserved values : <code>drag, wheelup, wheeldown</code>
