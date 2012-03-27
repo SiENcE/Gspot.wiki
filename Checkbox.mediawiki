@@ -1,6 +1,6 @@
 A checkbox with a label, which toggles its state when clicked.
 
-<code>local button = Gspot:button(label, pos, value, parent)</code>
+<code>local button = Gspot:button(label, pos, parent, value)</code>
 
 Additional values :
 :bool <code>value</code> indicates checked state
