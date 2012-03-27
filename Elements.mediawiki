@@ -7,17 +7,17 @@ The following gui elements are defined in Gspot.
 [[text]] (label, pos, parent)
 
 [[button]] (label, pos, parent)
-:[[option]] (label, pos, value, parent)
-:[[imgbutton]] (label, pos, img, parent)
+:[[option]] (label, pos, parent, value)
+:[[imgbutton]] (label, pos, parent, img)
 
-[[checkbox]] (label, pos, value, parent)
+[[checkbox]] (label, pos, parent, value)
 
 [[input]] (label, pos, parent)
 
-[[image]] (label, pos, img, parent)
+[[image]] (label, pos, parent, img)
 
 [[scrollgroup]] (label, pos, parent)
-:[[scroll]] (label, pos, values, parent)
+:[[scroll]] (label, pos, parent, values)
 
 [[feedback]] (label, pos, parent)
 
