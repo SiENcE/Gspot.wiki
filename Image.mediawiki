@@ -1,6 +1,8 @@
 An image with a label and no background box, which automatically resizes itself to the image's dimensions.
 
-<code>local image = Gspot:image(label, pos, img, parent)</code>
+<code>local image = Gspot:image(label, pos, parent, img)</code>
+
+This element overrides <code>Gspot.util.setimage()</code>
 
 Additional values :
-:string path or love.image <code>img</code> the image to display.
+:nil or string path or love.image <code>img</code> the image to display.
