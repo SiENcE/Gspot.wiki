@@ -34,6 +34,8 @@ pos = pos ^ number or Gspot:pos({number, number})</pre>
 
 <code>Gspot:pos()</code> also accepts a table with an incomplete set of named ordinals (x, y, w, h, r), or a table containing a pos index to be formatted, and returns a fully-formed pos type in either case, with missing values initialized to Gspot.style.unit.
 
+Operators return a new pos.
+
 <code>element:getpos()</code> returns the element's absolute position
 
 === style ===
