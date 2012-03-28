@@ -25,11 +25,11 @@ See [[Element Functions]].
 }
 
 pos = -pos
-pos = pos + number or Gspot:pos({number, number})
-pos = pos - number or Gspot:pos({number, number})
-pos = pos * number or Gspot:pos({number, number})
-pos = pos / number or Gspot:pos({number, number})
-pos = pos ^ number or Gspot:pos({number, number})</pre>
+pos = pos + number or Gspot:pos({x = number, y = number})
+pos = pos - number or Gspot:pos({x = number, y = number})
+pos = pos * number or Gspot:pos({x = number, y = number})
+pos = pos / number or Gspot:pos({x = number, y = number})
+pos = pos ^ number or Gspot:pos({x = number, y = number})</pre>
 <code>Gspot:pos(nil or {} or {number, number, number, number})</code> returns a table which inherits from Gspot.pos_mt.
 
 <code>Gspot:pos()</code> also accepts a table with an incomplete set of named ordinals (x, y, w, h, r), or a table containing a pos index to be formatted, and returns a fully-formed pos type in either case, with missing values initialized to Gspot.style.unit.
