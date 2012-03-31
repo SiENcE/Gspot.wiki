@@ -30,6 +30,9 @@ The following common values may be get and set.
 === Reserved values ===
 The following common values may be get but not set.
 
+<pre>element.elementtype</pre>
+The element type.
+
 <pre>element.Gspot</pre>
 :A reference to the instance which contains this element.
 
