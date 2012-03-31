@@ -1,15 +1,14 @@
 Text (using <code>element.label</code> as text), which fades over <code>element.life</code> seconds and then removes itself.
-If no positioning data is supplied, will automatically stack itself below existing feedback elements, and shifts upward when older feedback elements are removed.
 
 <pre>local element = Gspot:feedback(label, pos, parent, autopos)
 local element = Gspot:feedback(label)</pre>
 
 Additional constructor arguments :
-:bool or nil <code>autopos</code>
+:bool or nil <code>autopos</code> if true or nil, element will position itself in the top left corner of the screen, and shift existing auto-positioned elements down.
 
 Additional values :
 :number (0-255) <code>alpha</code> used for fading
-:number (seconds) <code>life</code> indicated maximum lifespan of this element.
+:number (seconds) <code>life</code> indicates maximum lifespan of this element.
 :bool <code>autopos</code> indicates if the element's positioning is being handled automatically.
 
 :number <code>Gspot.feedback.lines</code> the number of lines currently in the feedback queue.
