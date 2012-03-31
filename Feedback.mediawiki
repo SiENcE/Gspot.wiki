@@ -1,5 +1,7 @@
 Text (using <code>element.label</code> as text), which fades over <code>element.life</code> seconds and then removes itself.
 
+Note that <code>element.pos.w</code> and <code>element.pos.h</code> are set to <code>0</code>, so that feedback elements do not interfere with mouse input.
+
 <pre>local element = Gspot:feedback(label, pos, parent, autopos)
 local element = Gspot:feedback(label)</pre>
 
