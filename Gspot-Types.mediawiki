@@ -1,6 +1,6 @@
 The following object types are used within Gspot.
 
-=== element ===
+=== Gspot.element ===
 <pre>element = {
   elementtype = string,
   label = string or nil,
@@ -18,7 +18,7 @@ The element constructors call <code>Gspot:add(element)</code>, which inserts the
 
 See [[Element Functions]].
 
-=== pos (position) ===
+=== Gspot.pos ===
 <pre>element.pos, circ = {
   x = number,
   y = number,
@@ -44,7 +44,7 @@ Operators return a new Gspot.pos.
 
 <code>element:getpos()</code> returns the element's absolute position
 
-=== style ===
+=== element.style ===
 <pre>element.color = {
   unit = number,
   font = love.font,
@@ -56,11 +56,11 @@ Operators return a new Gspot.pos.
 }</pre>
 <code>element.style</code> inherits from <code>element.parent.style</code> or <code>Gspot.style</code>
 
-=== scollvalues ===
+=== Gspot.scollvalues ===
 <pre>scroll.values = {
   min = number,
   max = number,
   current = number,
   step = number
 }</pre>
-<code>Gspot:scrollvalues({number, number, number, number})</code> returns a set of values formatted for use by a scrollbar.
+Not strictly a datatype, <code>Gspot:scrollvalues({number, number, number, number})</code> returns a set of values formatted for use by a scrollbar.
