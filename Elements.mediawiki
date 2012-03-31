@@ -19,7 +19,7 @@ The following gui elements are defined in Gspot.
 [[scrollgroup]] (label, pos, parent)
 :[[scroll]] (label, pos, parent, values)
 
-[[feedback]] (label, pos, parent)
+[[feedback]] (label, pos, parent, autopos)
 
 [[hidden]] (label, pos, parent)
 
