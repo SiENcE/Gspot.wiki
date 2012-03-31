@@ -1,22 +1,25 @@
-__NOTOC__
 The following object types are used within Gspot.
 
 === element ===
 <pre>element = {
-  type = string,
+  elementtype = string,
   label = string or nil,
-  pos = Gspot.pos,
+  pos = Gspot.pos(pos),
   style = Gspot.style,
   parent = element reference or nil,
   children = {},
-  Gspot = reference,
+  Gspot = Gspot,
 }</pre>
-<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> (and thereby also <code>Gstop.util</code>), and contains a reference to the Gspot instance which created it. This is then filled out by <code>Gspot:add(element)</code>, which performs any additional formatting required, and calls <code>element.parent:addchild(element)</code>, before inserting the element into <code>Gspot.elements</code>.
+<code>Gspot:element(type, label, pos, parent)</code> returns a table which inherits from <code>Gspot[type]</code> (and thereby also <code>Gspot.util</code>), and contains a reference to the Gspot instance which created it.
+
+When the element constructor calls Gspot:pos(pos), it will set element.shape = 'circle' if <code>circ</code>.
+
+The element constructors call <code>Gspot:add(element)</code>, which inserts the element into Gspot's element heirarchy.
 
 See [[Element Functions]].
 
 === pos (position) ===
-<pre>element.pos = {
+<pre>element.pos, circ = {
   x = number,
   y = number,
   w = number,
@@ -30,11 +33,14 @@ pos = pos - number or Gspot:pos({x = number, y = number})
 pos = pos * number or Gspot:pos({x = number, y = number})
 pos = pos / number or Gspot:pos({x = number, y = number})
 pos = pos ^ number or Gspot:pos({x = number, y = number})</pre>
-<code>Gspot:pos(nil or {} or {number, number, number, number})</code> returns a table which inherits from Gspot.pos_mt.
+<code>Gspot:pos(nil or {} or {number, number, number, number},  or {number, number, number})</code> returns a table which inherits from Gspot.pos_mt.
 
-<code>Gspot:pos()</code> also accepts a table with an incomplete set of named ordinals (x, y, w, h, r), or a table containing a pos index to be formatted, and returns a fully-formed pos type in either case, with missing values initialized to Gspot.style.unit.
+<code>Gspot:pos()</code> also accepts a table with an incomplete set of named ordinals (x, y, w, h, r), or a table containing a pos index to be copied, and returns a fully-formed pos type in either case, with missing x, y values initialized to <code>0</code> and missing <code>w, h</code>Gspot.style.unit.
 
-Operators return a new pos.
+If a table is supplied as argument, and t.r is specified, or exactly three ordered values are present, it is assumed that a 
+circle is desired, <code>w, h</code> will be set to <code>r * 2</code>, and Gspot:pos() returns true as a second value.
+
+Operators return a new Gspot.pos.
 
 <code>element:getpos()</code> returns the element's absolute position
 
