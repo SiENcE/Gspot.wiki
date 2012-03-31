@@ -22,24 +22,7 @@ Returns a reference to a deep clone of <code>tab</code> with false values omitte
 <pre>Gspot.getindex(tab, val)</pre>
 Returns the index in <code>tab</code> at which <code>val</code> is found, or <code>False</code>.
 
-<pre>Gspot:element()</pre>
-Returns a basic <code>element</code> table based on supplied parameters. See [[Gspot Types]]
-
-Called by <code>Gspot[elementtype]()</code>
-
-<pre>Gspot:pos()
-Gspot:pos(table)
-Gspot:pos(element)</pre>
-Returns a new <code>pos</code> table based on supplied parameters. See [[Gspot Types]]
-
-Called by <code>Gspot.element()</code>
-
-<pre>Gspot:scrollvalues()</pre>
-Returns a new <code>scrollvalues</code> table based on supplied parameters. See [[Gspot Types]]
-
-Called by <code>Gspot.scroll()</code>
-
-<pre>Gspot:add(element, setscroller)</pre>
+<pre>Gspot:add(element)</pre>
 Fills out an element, and inserts it in <code>Gspot.elements</code>
 
 <pre>Gspot:rem(element)</pre>
@@ -53,4 +36,8 @@ Called by <code>element:focus()</code>
 <pre>Gspot:unfocus()</pre>
 Clears focus.
 
+<pre>Gspot:scrollvalues()</pre>
+Returns a new <code>scrollvalues</code> table based on supplied parameters. See [[Gspot Types]]
+
+Called by <code>Gspot.scroll()</code>
 ----
