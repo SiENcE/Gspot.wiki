@@ -16,6 +16,10 @@ Called from <code>love.mouserelease(x, y, button)</code>
 <pre>Gspot:keypress(key, code)</pre>
 Called from <code>love.keypressed(key, code)</code>
 
+<pre>Gspot:getmouse()</pre>
+Used by Gspot to retrieve the mouse's position in all cases except <code>Gspot.mousepressed</code> and <code>Gspot.mousereleased</code>.
+Defaults to <code>return love.mouse.getPosition()</code>.
+
 <pre>Gspot:clone(tab)</pre>
 Returns a reference to a deep clone of <code>tab</code> with false values omitted, and metatables copied from <code>tab</code>.
 
