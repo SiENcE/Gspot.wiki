@@ -27,6 +27,9 @@ The following common values may be get and set.
 <pre>element.tip = 'string'</pre>
 :Displays string in a box when the mouse is over the element.
 
+<pre>element.next = element</pre>
+:An element which will receive focus if tab is pressed while this element has focus.
+
 === Reserved values ===
 The following common values may be get but not set.
 
