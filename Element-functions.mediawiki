@@ -85,6 +85,9 @@ If <code>sutostack</code> stacks child below the lowest (by position) element in
 <pre>element:remchild(child)</pre>
 Removes <code>child</code> from <code>element.children</code> sets <code>child.parent</code> to <code>nil</code>, adjusts <code>child.pos</code> to maintain its absolute positioning, and re-assigns <code>child.style</code>'s inheritance to <code>Gspot.style</code> without changing values.
 
+<pre>element:replace(replacement)</pre>
+Replaces <code>element</code> with <code>replacement</code>, at the same level in the draw order.
+
 <pre>element:getlevel()</pre>
 Returns element's position in the draw order, lower values being drawn first.
 
