@@ -77,10 +77,15 @@ Returns the topmost element (lowest in draw order) of <code>element</code>'s hei
 <pre>element:getmaxh()</pre>
 Returns the accrued height of element's children.
 
+<pre>element:getmaxw()</pre>
+Returns the accrued width of element's children.
+
 <pre>element:addchild(child, autostack)</pre>
 Adds <code>child</code> to <code>element.children</code>, sets <code>child.parent</code> to <code>element</code>, and re-assigns <code>child.style</code>'s inheritance.
 
-If <code>sutostack</code> stacks child below the lowest (by position) element in element.children, excluding <code>element.scroller</code>, using <code>element:getmaxh()</code>.
+If <code>autostack</code> is a number, stacks child this many across, before starting a new line.
+If <code>autostack</code> is "grid", stacks child across, limiting to element.pos.w before starting a new line.
+If <code>autostack</code> is "horizontal" or "vertical", stacks child beside or below element.children, excluding <code>element.scroller</code>.
 
 <pre>element:remchild(child)</pre>
 Removes <code>child</code> from <code>element.children</code> sets <code>child.parent</code> to <code>nil</code>, adjusts <code>child.pos</code> to maintain its absolute positioning, and re-assigns <code>child.style</code>'s inheritance to <code>Gspot.style</code> without changing values.
