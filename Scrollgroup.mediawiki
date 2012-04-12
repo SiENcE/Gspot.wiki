@@ -1,8 +1,10 @@
 Uses a screenbuffer to draw scrollable content.
 
-<pre>local element = Gspot:scrollgroup(label, pos, parent)</pre>
+<pre>local element = Gspot:scrollgroup(label, pos, parent, axis)</pre>
+
+Additional constructor parameters :
+:axis : "horizontal", "vertical", or "both"
 
 Additional values :
-:Gspot.scroll <code>scroller</code> This element's scrollbar, which it automatically generates when created.
-:love.screenbuffer <code>canvas</code> The screenbuffer to which this element's children will be drawn.
-:number <code>maxh</code> The accrued height of this element's content.
+:Gspot.scroll <code>scrollh, scrollv</code> This element's scrollbars, which it automatically generates when created.
+Nil if only one is used
