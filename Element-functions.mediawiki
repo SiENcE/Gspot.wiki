@@ -49,7 +49,7 @@ Returns <code>True</code>if point <code>pos.x, pos.y</code> or <code>element.pos
 
 Returns <code>False</code> otherwise.
 
-<pre>element:containstpoint(point)</pre>
+<pre>element:containspoint(point)</pre>
 Where point is a table containing at least x, y.
 
 Returns true if point falls within the bounds of element's shape.
